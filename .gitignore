@@ -1,0 +1,130 @@
+# initialize-git: start
+# macOS and Apple filesystem metadata
+.DS_Store
+.DS_STORE
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+
+# Windows Explorer and filesystem metadata
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Temporary, backup, and local work files
+*~
+*.bak
+*.old
+*.orig
+*.rej
+*.tmp
+*.tmp.*
+*.temp
+*.swp
+*.swo
+*.swn
+.temp/
+.temporary/
+
+# Local tool, editor, and workspace artifacts
+.claude/worktrees/
+.codex/worktrees/
+.worktrees/
+.editorconfig
+.remember/
+.idea/
+.code-workspace
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+
+# Local exports, renders, generation output, and AI models
+.export/
+.exports/
+.render/
+.renders/
+.generation/
+.generations/
+.generated/
+.aimodels/
+
+# Local environments, secrets, and certificates
+.venv/
+.venv*/
+venv/
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python bytecode, tooling, tests, and distributions
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+wheels/
+
+# JavaScript, TypeScript, and web build output
+node_modules/
+bower_components/
+jspm_packages/
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.astro/
+.vite/
+.turbo/
+coverage/
+playwright-report/
+test-results/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Common compiled-language and package-manager artifacts
+.gradle/
+*.class
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# Logs and runtime state
+*.log
+logs/
+*.pid
+*.pid.lock
+# initialize-git: end

@@ -1,0 +1,15 @@
+vehicle,label
+bike,Wheels
+car,Wheels
+bus,Wheels
+motorcycle,Wheels
+unicycle,Wheels
+scooter,Wheels
+truck,Wheels
+train,No Wheels
+yacht,No Wheels
+plane,No Wheels
+boat,No Wheels
+submarine,No Wheels
+tank,No Wheels
+helicopter,No Wheels

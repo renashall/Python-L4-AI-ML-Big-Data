@@ -1,0 +1,10 @@
+# Direct dependencies for the course Python scripts.
+ipython
+keras>=3
+matplotlib
+numpy
+pandas
+pillow
+scikit-learn
+torch
+torchvision
