@@ -2,7 +2,7 @@
 #<Header 1> Lesson 7 - Fruit Image Recognition
 #<Body> Turn fruit photos into grayscale pixel features, train a logistic regression classifier, and inspect misclassified images.
 #<Body>
-#<Body> Upload `fruits-images-dataset.zip` through the Colab Files pane before running Cell 2 while the course ZIP is pending publication on GitHub.
+#<Body> Cell 2 downloads the fruit image dataset from Google Drive.
 
 #<Cell 1> Import Tools
 # os lists the fruit folders and the image files they contain.
@@ -24,16 +24,11 @@ from sklearn.metrics import accuracy_score
 from sklearn.model_selection import train_test_split
 
 #<Cell 2> Extract the Fruit Image Dataset
-archive_url = "https://raw.githubusercontent.com/renashall/Python-L4-AI-ML-Big-Data/main/Materials/Datasets/Lessons/fruits-images-dataset.zip"
-#<Colab Replace> archive_path = Path("fruits-images-dataset.zip")
-archive_path = Path(__file__).resolve().parents[2] / "Datasets" / "Lessons" / "fruits-images-dataset.zip"
+archive_url = "https://drive.usercontent.google.com/download?id=1OsldkHwmI-9UX2YLX3Nqr6vznePwhucC&export=download&confirm=t"
 workspace = TemporaryDirectory()
 work_dir = Path(workspace.name)
-
-# Use a course copy when available because the fruit ZIP is pending publication.
-if not archive_path.is_file():
-    archive_path = work_dir / "fruits-images-dataset.zip"
-    urlretrieve(archive_url, archive_path)
+archive_path = work_dir / "fruits-images-dataset.zip"
+urlretrieve(archive_url, archive_path)
 
 with ZipFile(archive_path) as archive:
     archive.extractall(work_dir)

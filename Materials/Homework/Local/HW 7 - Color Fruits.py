@@ -2,7 +2,7 @@
 #<Header 1> HW 7 - Color Fruits
 #<Body> Extract red, green, and blue pixel values from fruit photos, then train a classifier and inspect its mistakes.
 #<Body>
-#<Body> Upload `fruits-images-dataset.zip` through the Colab Files pane before running Cell 2 while the course ZIP is pending publication on GitHub.
+#<Body> Cell 2 downloads the fruit image dataset from Google Drive.
 
 #<Cell 1> Import Tools
 # Python's standard library locates and unpacks the images and writes the feature CSV.
@@ -23,24 +23,11 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
 
 #<Cell 2> Extract the Fruit Image Dataset
-#<Colab Replace> dataset_dir = Path(".")
-dataset_dir = Path(__file__).resolve().parents[2] / "Datasets" / "Lessons"
-archive_url = "https://raw.githubusercontent.com/renashall/Python-L4-AI-ML-Big-Data/main/Materials/Datasets/Lessons/fruits-images-dataset.zip"
-archive_path = dataset_dir / "fruits-images-dataset.zip"
-archive_root = "fruits-images-dataset"
-# The original lesson archive is still available in older checkouts.
-if not archive_path.is_file():
-    archive_path = dataset_dir / "Fruit-Images-Dataset.zip"
-    archive_root = "Fruit-Images-Dataset-master"
-# Keep the extracted images and generated CSV together in a temporary directory.
+archive_url = "https://drive.usercontent.google.com/download?id=1OsldkHwmI-9UX2YLX3Nqr6vznePwhucC&export=download&confirm=t"
 workspace = TemporaryDirectory()
 work_dir = Path(workspace.name)
-
-# Use a course copy when available because the fruit ZIP is pending publication.
-if not archive_path.is_file():
-    archive_path = work_dir / "fruits-images-dataset.zip"
-    urlretrieve(archive_url, archive_path)
-    archive_root = "fruits-images-dataset"
+archive_path = work_dir / "fruits-images-dataset.zip"
+urlretrieve(archive_url, archive_path)
 
 with ZipFile(archive_path) as archive:
     archive.extractall(work_dir)
@@ -60,7 +47,7 @@ def get_img(file_path):
     return list(red.getdata()) + list(green.getdata()) + list(blue.getdata())
 
 #<Cell 4> Preview an Original and Resized Image
-trainPath = work_dir / archive_root / "Training"
+trainPath = work_dir / "fruits-images-dataset" / "Training"
 
 def show_img(img_path, resize=True):
     with Image.open(img_path) as source:

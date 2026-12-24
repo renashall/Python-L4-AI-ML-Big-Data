@@ -26,6 +26,9 @@ In this course, students will use Python in Google Colaboratory to train, evalua
 - [Lesson 8: Medical Cost Prediction](#lesson-8-medical-cost-prediction)
 - [Lesson 9: Review and Workshop](#lesson-9-review-and-workshop)
 - [Lesson 10: Final Project Presentations](#lesson-10-final-project-presentations)
+
+<!-- pagebreak -->
+
 ## Lesson 1: Machine Learning
 
 Students learn how a model uses labeled examples to classify text.

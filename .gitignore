@@ -33,6 +33,7 @@ $RECYCLE.BIN/
 .temporary/
 
 # Local tool, editor, and workspace artifacts
+.local/
 .claude/worktrees/
 .codex/worktrees/
 .worktrees/
@@ -132,3 +133,6 @@ logs/
 # Word exports and the course outline exporter's source template
 *.docx
 !/.agents/skills/export-course-outline/references/templates/course-outline.docx
+
+# Local Google Slides editing skill
+/.agents/skills/google-slide-editor/
