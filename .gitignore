@@ -128,3 +128,7 @@ logs/
 *.pid
 *.pid.lock
 # initialize-git: end
+
+# Word exports and the course outline exporter's source template
+*.docx
+!/.agents/skills/export-course-outline/references/templates/course-outline.docx
