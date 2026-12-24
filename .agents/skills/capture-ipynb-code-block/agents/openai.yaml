@@ -1,0 +1,6 @@
+interface:
+  display_name: "Capture IPYNB Code Blocks"
+  short_description: "Export notebook code cells as PNG images"
+  default_prompt: "Use $capture-ipynb-code-block to export the code cells from my notebook as PNG images."
+  icon_small: "./assets/small-logo.svg"
+  icon_large: "./assets/large-logo.svg"

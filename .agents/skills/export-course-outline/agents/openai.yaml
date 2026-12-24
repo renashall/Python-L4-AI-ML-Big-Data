@@ -1,0 +1,9 @@
+interface:
+  display_name: "Export Course Outline"
+  short_description: "Export the course outline to the matching Word layout"
+  default_prompt: "Use $export-course-outline to refresh Materials/Course Outline.docx from the Markdown outline."
+  icon_small: "./assets/small-logo.svg"
+  icon_large: "./assets/large-logo.svg"
+  brand_color: "#FFFFFF"
+policy:
+  allow_implicit_invocation: true

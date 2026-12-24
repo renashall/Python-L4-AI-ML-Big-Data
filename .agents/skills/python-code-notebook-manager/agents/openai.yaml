@@ -1,0 +1,6 @@
+interface:
+  display_name: "Python Code and Notebook Manager"
+  short_description: "Test local Python and build matching Colab notebooks"
+  default_prompt: "Use $python-code-notebook-manager to write and test a lesson script, then build its Colab notebook."
+  icon_small: "./assets/small-logo.svg"
+  icon_large: "./assets/large-logo.svg"

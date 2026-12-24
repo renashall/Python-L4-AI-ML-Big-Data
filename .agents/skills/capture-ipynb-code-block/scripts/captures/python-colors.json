@@ -1,0 +1,63 @@
+{
+  "dark": {
+    "background": "#221f1d",
+    "tokens": {
+      "Token": "#d5d1cf",
+      "Comment": "italic #665E59",
+      "Keyword": "bold #C7910C",
+      "Keyword.Constant": "bold #E35535",
+      "Keyword.Type": "nobold #A85FF1",
+      "Operator": "#C7910C",
+      "Operator.Word": "bold #C7910C",
+      "Punctuation": "#D5D1CF66",
+      "Name.Builtin": "#11B7D4",
+      "Name.Function": "#11B7D4",
+      "Name.Namespace": "#BDB8B4",
+      "Name.Decorator": "#D46EC0",
+      "Name.Variable.PythonCapture": "#C62F52",
+      "Name.Variable.PythonKeywordArgument": "#D46EC0",
+      "Name.Class.PythonCapture": "#A85FF1",
+      "Literal.String": "#00A884",
+      "Literal.String.Doc": "italic #4183AFCC",
+      "Literal.String.Escape": "#E35535",
+      "Literal.Number": "#D4770C"
+    }
+  },
+  "light": {
+    "background": "#f6f8fa",
+    "tokens": {
+      "Token": "#24292f",
+      "Text.Whitespace": "#bbbbbb",
+      "Comment": "italic #3D7B7B",
+      "Comment.Preproc": "noitalic #9C6500",
+      "Keyword": "bold #008000",
+      "Keyword.Pseudo": "nobold",
+      "Keyword.Type": "nobold #B00040",
+      "Operator": "#666666",
+      "Operator.Word": "bold #AA22FF",
+      "Name.Builtin": "#008000",
+      "Name.Function": "#0000FF",
+      "Name.Class": "bold #0000FF",
+      "Name.Namespace": "bold #0000FF",
+      "Name.Exception": "bold #CB3F38",
+      "Name.Variable": "#19177C",
+      "Name.Constant": "#880000",
+      "Name.Label": "#767600",
+      "Name.Entity": "bold #717171",
+      "Name.Attribute": "#687822",
+      "Name.Tag": "bold #008000",
+      "Name.Decorator": "#AA22FF",
+      "Literal.String": "#BA2121",
+      "Literal.String.Doc": "italic",
+      "Literal.String.Interpol": "bold #A45A77",
+      "Literal.String.Escape": "bold #AA5D1F",
+      "Literal.String.Regex": "#A45A77",
+      "Literal.String.Symbol": "#19177C",
+      "Literal.String.Other": "#008000",
+      "Literal.Number": "#666666",
+      "Name.Variable.PythonCapture": "#b40052",
+      "Name.Variable.PythonKeywordArgument": "#a62671",
+      "Name.Class.PythonCapture": "#a000b8"
+    }
+  }
+}
