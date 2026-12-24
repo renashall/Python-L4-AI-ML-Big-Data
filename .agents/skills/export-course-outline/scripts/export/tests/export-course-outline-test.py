@@ -63,6 +63,17 @@ class ExportCourseOutlineTest(unittest.TestCase):
         self.assertEqual(second.returncode, 0, second.stderr)
         self.assertEqual(self.output.stat().st_mtime_ns, previous_mtime)
 
+    def test_page_break_marker_starts_only_the_first_lesson_on_a_new_page(self):
+        markdown = self.markdown.replace("\n## Lesson 1:", "\n\n<!-- pagebreak -->\n\n## Lesson 1:", 1)
+        run = self.run_export(markdown)
+        self.assertEqual(run.returncode, 0, run.stderr)
+
+        with ZipFile(self.output) as package:
+            document = ET.fromstring(package.read(DOCUMENT))
+        page_starts = document.findall(f".//{W}p/{W}pPr/{W}pageBreakBefore/../..")
+        self.assertEqual([next(heading.iter(W + "t")).text for heading in page_starts],
+                         ["Lesson 1: Machine Learning"])
+
     def test_edits_add_text_and_linked_lessons_without_changing_layout_parts(self):
         markdown = self.markdown.replace("(Level 4)", "(Advanced)").replace(
             "**Course Outline**", "**Updated Course Outline**",

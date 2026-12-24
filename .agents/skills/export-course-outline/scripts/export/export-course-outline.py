@@ -23,6 +23,7 @@ PACKAGE_RELATIONSHIPS = "http://schemas.openxmlformats.org/package/2006/relation
 XML_SPACE = "{http://www.w3.org/XML/1998/namespace}space"
 LESSON = r"## (Lesson [1-9]\d*: \S.*)"
 INDEX_ENTRY = r"- \[([^\]]+)\]\(#([^\s)]+)\)"
+PAGE_BREAK = "<!-- pagebreak -->"
 HYPERLINK = re.compile(r"\[([^\[\]]+)\]\((https://[^\s()<>]+)\)")
 
 
@@ -47,6 +48,7 @@ class Outline:
     introduction: str
     information: Information | None
     lessons: list[Lesson]
+    break_after_index: bool = False
 
 
 def parse_outline(markdown: str) -> Outline:
@@ -95,6 +97,10 @@ def parse_outline(markdown: str) -> Outline:
         index.append((line_number, *match.groups()))
         take(INDEX_ENTRY, "a lesson index link")
 
+    break_after_index = line == PAGE_BREAK
+    if break_after_index:
+        line_number, line = next(remaining, (line_number + 1, ""))
+
     lessons = []
     while line:
         lessons.append(Lesson(
@@ -115,7 +121,7 @@ def parse_outline(markdown: str) -> Outline:
         if lesson_number in lesson_numbers:
             raise ValueError(f"Markdown line {index_line}: duplicate {lesson_number}.")
         lesson_numbers.add(lesson_number)
-    return Outline(title, subtitle, introduction, information, lessons)
+    return Outline(title, subtitle, introduction, information, lessons, break_after_index)
 
 
 def text_of(element: ET.Element) -> str:
@@ -209,6 +215,11 @@ def replace_body(document: ET.Element, outline: Outline, relationships: ET.Eleme
     template_rows = list(rows)
     blocks = [lesson_slots[i:i + 4] for i in range(0, len(lesson_slots), 4)]
     assert len(blocks) == len(template_rows) >= 2
+
+    if outline.break_after_index:
+        properties = blocks[0][0].find(W + "pPr")
+        keep_lines = properties.find(W + "keepLines")
+        properties.insert(list(properties).index(keep_lines) + 1, ET.Element(W + "pageBreakBefore"))
 
     # The TOC field spans the index. Its boundary runs follow the first and last row.
     opening = template_rows[0].find(f"{W}r/{W}instrText/..")
