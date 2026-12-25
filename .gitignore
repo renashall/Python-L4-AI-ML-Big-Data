@@ -134,5 +134,5 @@ logs/
 *.docx
 !/.agents/skills/export-course-outline/references/templates/course-outline.docx
 
-# Local Google Slides editing skill
-/.agents/skills/google-slide-editor/
+# Google Slide Editor run reports
+/.slide-editor-data/

@@ -26,6 +26,8 @@ Follow the course skills and naming rules for local Python files and Colab noteb
 - Use the [capture-ipynb-code-block](.agents/skills/capture-ipynb-code-block/SKILL.md) skill to capture or export notebook code cells as PNG images.
 - Name lesson notebooks and Python files `Lesson X - Name.ipynb` and `Lesson X - Name.py`. Use `Lesson X-Y - Name` for lesson ranges, such as `Lesson 9-10 - Name.py`, and `HW X - Name` for homework, including ranges where applicable.
 - When a lesson or homework item has both a notebook and Python file, keep identical basenames and identical Python code, with the `.py` file authoritative.
+- Keep `requirements.txt` limited to direct third-party dependencies needed by course code and repository tools. Update it in the same change whenever those dependencies are added, removed, or need different version constraints.
+- Confirm that no course code, notebook, or repository tool still needs a dependency before removing it from `requirements.txt`.
 
 ## Datasets
 

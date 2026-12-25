@@ -1,0 +1,10 @@
+interface:
+  display_name: "Google Slide Editor"
+  short_description: "Coordinate template reviews and Level 4 lesson slide updates"
+  icon_small: "./assets/small-logo.svg"
+  icon_large: "./assets/large-logo.svg"
+  brand_color: "#FFFFFF"
+  default_prompt: "Use $google-slide-editor to survey all ten lessons with reviewers, then supervise a fresh editor for each lesson and verify every update."
+
+policy:
+  allow_implicit_invocation: false

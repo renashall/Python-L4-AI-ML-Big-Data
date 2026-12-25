@@ -13,6 +13,7 @@ In this course, students will use Python in Google Colaboratory to train, evalua
 **References:**
 
 - GitHub Repository: [https://github.com/renashall/Python-L4-AI-ML-Big-Data](https://github.com/renashall/Python-L4-AI-ML-Big-Data)
+- Fruits Image Dataset: [https://drive.google.com/file/d/1OsldkHwmI-9UX2YLX3Nqr6vznePwhucC/view?usp=drive_link](https://drive.google.com/file/d/1OsldkHwmI-9UX2YLX3Nqr6vznePwhucC/view?usp=drive_link)
 
 ## Index
 
