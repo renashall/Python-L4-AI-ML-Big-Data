@@ -1,5 +1,6 @@
 ---
 name: google-slide-editor
+disable-model-invocation: true
 description: Coordinate the Python Level 4 AI, ML and Big Data Google Slides review and refresh. Use for course-wide template checks, lesson deck edits, notebook screenshots, local results, coach slides, and sample class posts.
 metadata:
   id: "c51cba8d878f93ff01051ac77fa09bfb"
